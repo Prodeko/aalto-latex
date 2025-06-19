@@ -252,6 +252,11 @@
 \RequirePackage{chngcntr}%Allows counter dependencies to be changed for appendix
 \RequirePackage{xurl}% Break long urls over lines. Loads url.sty.
 %
+% Set up input path for the aaltologo package
+\providecommand{\aaltologoPath}{}
+\makeatletter
+\def\input@path{{\aaltologoPath}}
+
 %% Set up the logo
 %% Note that BIZ and ARTS still (2012-08-17) use old logos as the
 %% aaltologo-package is not up-to-date. Hence there are calls to ECON and TAIK
@@ -1397,3 +1402,5 @@
   }{}%
 }%
 \endinput
+
+\makeatother
