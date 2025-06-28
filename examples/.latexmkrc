@@ -1,0 +1,2 @@
+do "../.latexmkrc";
+$ENV{'TEXINPUTS'} = '..';
