@@ -1,28 +1,13 @@
 {
-    "latex-workshop.latex.outDir": "out",
+    "latex-workshop.latex.outDir": "./out",
+    "latex-workshop.latex.autoBuild.cleanAndRetry.enabled": false,
+    "latex-workshop.latex.autoClean.run": "never",
     "latex-workshop.latex.autoBuild.run": "onSave",
-    "latex-workshop.latex.clean.fileTypes": [
-        "%DOCFILE%.aux",
-        "%DOCFILE%.bbl",
-        "%DOCFILE%.blg",
-        "%DOCFILE%.idx",
-        "%DOCFILE%.ind",
-        "%DOCFILE%.lof",
-        "%DOCFILE%.lot",
-        "%DOCFILE%.out",
-        "%DOCFILE%.toc",
-        "%DOCFILE%.acn",
-        "%DOCFILE%.acr",
-        "%DOCFILE%.alg",
-        "%DOCFILE%.glg",
-        "%DOCFILE%.glo",
-        "%DOCFILE%.gls",
-        "%DOCFILE%.fls",
-        "%DOCFILE%.fdb_latexmk",
-        "%DOCFILE%.snm",
-        "%DOCFILE%.synctex(busy)",
-        "%DOCFILE%.synctex.gz(busy)",
-        "%DOCFILE%.nav",
-        "%DOCFILE%.vrb"
-    ]
+    "latex-workshop.intellisense.citation.backend": "biblatex",
+    "latex-workshop.bibtex-format.tab": "4 spaces",
+    "latex-workshop.synctex.afterBuild.enabled": true,
+    "latex-workshop.latex.recipe.default": "lastUsed",
+    "latex-workshop.latex.rootFile.useSubFile": false,
+    "latex-workshop.latex.rootFile.doNotPrompt": true,
+    "latex-workshop.view.pdf.viewer": "tab"
 }
