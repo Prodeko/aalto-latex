@@ -1401,6 +1401,27 @@
   }{}%
   }{}%
 }%
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%% Custom biblatex citation macros for Finnish citations. See docs for usage.
+
+\newcommand{\myBiblatexSetup}{%
+\DeclareCiteCommand{\parencitedot}[\mkbibparens]
+  {\usebibmacro{prenote}}
+  {\usebibmacro{cite}}
+  {\multicitedelim}
+  {\usebibmacro{postnote}\addperiod}
+}
+
+% Hook to automatically run if biblatex is loaded
+\AtBeginDocument{%
+  \@ifpackageloaded{biblatex}{%
+    \myBiblatexSetup
+  }{%
+    \PackageWarning{yourclass}{biblatex not loaded; \string\parencitedot\space command not defined yet}%
+  }%
+}
+
 \endinput
 
 \makeatother
