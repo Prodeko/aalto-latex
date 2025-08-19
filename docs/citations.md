@@ -50,3 +50,11 @@ Kuitenkin `parencitedot`-komennossa on käytettävä tätä muotoa ja erillisten
 - `(\cites[][s. 11]{annasivulaNotaBeneAineistoon2014}[][s. 4]{kauranenTutkimusraportinKirjoittamisenOpas2007}.)`
   
   (Anna Sivula ja Petri Saarikoski 2014, s. 11; Kauranen, Mustakallio ja Palmgren 2007, s. 4.)
+
+---
+
+Suomenkielisessä tekstissä pitää joskus merkitä viittauksia genetiivimuodossa. Tämän voi tehdä kirjoittamalla lähteen kirjoittajan manuaalisesti ja käyttämällä `\citeyear`-komentoa. (Aaltoviiva `~` latexissa luo non-breaking välilyönnin jolloin latex ei tee vahingossa rivinvaihtoa viitteen keskelle)
+
+- `Breyerin~ym.~(\citeyear{breyerRoleElectricitybasedHydrogen2024}) mukaan`
+
+  Breyerin ym. (2024) mukaan
